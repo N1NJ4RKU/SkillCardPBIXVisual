@@ -1,0 +1,17 @@
+{
+		"version": "1.0.0.0",
+		"author": {"name":"Power BI User","email":"user@powerbi.com"},
+		"resources": [
+			{
+				"resourceId": "rId0",
+				"sourceType": 5,
+				"file": "resources/skillsMatrixCard1A2B3C4D5E6F.pbiviz.json"
+			}
+		],
+		"visual": {"name":"skillsMatrixCard","displayName":"Skills Matrix Card","guid":"skillsMatrixCard1A2B3C4D5E6F","visualClassName":"SkillsMatrixCard","version":"1.0.0.0","description":"Baseball-card style skills matrix that groups expertise under discipline swimlanes with proficiency score overlays.","supportUrl":"https://community.powerbi.com","gitHubUrl":""},
+		"metadata": {
+			"pbivizjson": {
+				"resourceId": "rId0"
+			}
+		}
+	}

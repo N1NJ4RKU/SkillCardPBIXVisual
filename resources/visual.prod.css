@@ -1,0 +1,27 @@
+/*
+ * visual.less
+ * Minimal base styles — most styling is applied inline in visual.ts
+ * to keep everything in one place for easy maintenance.
+ */
+.skillsMatrixCard {
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.skillsMatrixCard * {
+  box-sizing: border-box;
+}
+.skillsMatrixCard .expertise-cell:hover {
+  filter: brightness(0.95);
+}
+.skillsMatrixCard::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+.skillsMatrixCard::-webkit-scrollbar-track {
+  background: transparent;
+}
+.skillsMatrixCard::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 2px;
+}
+

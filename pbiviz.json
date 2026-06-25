@@ -1,0 +1,42 @@
+{
+  "visual": {
+    "name": "skillsMatrixCard",
+    "displayName": "Skills Matrix Card",
+    "guid": "skillsMatrixCard",
+    "visualClassName": "SkillsMatrixCard",
+    "version": "4.0.0.0",
+    "description": "Baseball-card style skills matrix that groups expertise under discipline swimlanes with proficiency score overlays.",
+    "supportUrl": "https://community.powerbi.com",
+    "gitHubUrl": ""
+  },
+  "apiVersion": "5.7.0",
+  "author": {
+    "name": "ME4A Beckham Lee",
+    "email": "beckham_lee_wen_jie@defence.gov.sg"
+  },
+  "assets": {
+    "icon": "assets/icon.png"
+  },
+  "externalJS": [],
+  "style": "style/visual.less",
+  "capabilities": "capabilities.json",
+  "stringResources": [],
+  "interactivity": {
+    "selection": true,
+    "supportsContextMenu": true,
+    "supportsHighlight": true,
+    "allowInteractions": true
+  },
+  "supportsMultiVisualSelection": true,
+  "supportsLandingPage": true,
+  "supportsEmptyDataView": true,
+  "supportsKeyboardFocus": true,
+  "supportsHighContrast": true,
+  "renderingEvents": true,
+  "localization": {
+    "cultures": [
+      "en-US"
+    ],
+    "defaultCulture": "en-US"
+  }
+}

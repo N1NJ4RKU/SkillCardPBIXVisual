@@ -1,0 +1,17 @@
+{
+		"version": "4.0.0.0",
+		"author": {"name":"ME4A Beckham Lee","email":"beckham_lee_wen_jie@defence.gov.sg"},
+		"resources": [
+			{
+				"resourceId": "rId0",
+				"sourceType": 5,
+				"file": "resources/skillsMatrixCard.pbiviz.json"
+			}
+		],
+		"visual": {"name":"skillsMatrixCard","displayName":"Skills Matrix Card","guid":"skillsMatrixCard","visualClassName":"SkillsMatrixCard","version":"4.0.0.0","description":"Baseball-card style skills matrix that groups expertise under discipline swimlanes with proficiency score overlays.","supportUrl":"https://community.powerbi.com","gitHubUrl":""},
+		"metadata": {
+			"pbivizjson": {
+				"resourceId": "rId0"
+			}
+		}
+	}

@@ -1,0 +1,591 @@
+{
+    "dataRoles": [
+        {
+            "displayName": "Person Name",
+            "name": "personName",
+            "kind": "Grouping"
+        },
+        {
+            "displayName": "Certificate Discipline",
+            "name": "certDiscipline",
+            "kind": "Grouping"
+        },
+        {
+            "displayName": "Certificate Expertise",
+            "name": "certExpertise",
+            "kind": "Grouping"
+        },
+        {
+            "displayName": "Certificate Name",
+            "name": "certName",
+            "kind": "Grouping"
+        },
+        {
+            "displayName": "Proficiency",
+            "name": "proficiency",
+            "kind": "Grouping"
+        }
+    ],
+    "dataViewMappings": [{
+        "categorical": {
+            "categories": {
+                "select": [
+                    { "bind": { "to": "personName" } },
+                    { "bind": { "to": "certDiscipline" } },
+                    { "bind": { "to": "certExpertise" } },
+                    { "bind": { "to": "certName" } },
+                    { "bind": { "to": "proficiency" } }
+                ],
+                "dataReductionAlgorithm": { "top": { "count": 10000 } }
+            }
+        }
+    }],
+    "objects": {
+        "card": {
+            "displayName": "Card",
+            "properties": {
+                "showPersonName": {
+                    "displayName": "Show Person Name",
+                    "type": {
+                        "bool": true
+                    }
+                }
+            }
+        },
+        "header": {
+            "displayName": "Header",
+            "properties": {
+                "nameFontSize": {
+                    "displayName": "Name Font Size (px)",
+                    "type": {
+                        "numeric": true
+                    }
+                },
+                "subtitleFontSize": {
+                    "displayName": "Subtitle Font Size (px)",
+                    "type": {
+                        "numeric": true
+                    }
+                },
+                "avatarBackgroundColor": {
+                    "displayName": "Avatar Background Color",
+                    "type": {
+                        "fill": {
+                            "solid": {
+                                "color": true
+                            }
+                        }
+                    }
+                },
+                "avatarFontColor": {
+                    "displayName": "Avatar Font Color",
+                    "type": {
+                        "fill": {
+                            "solid": {
+                                "color": true
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "kpi": {
+            "displayName": "KPI",
+            "properties": {
+                "backgroundColor": {
+                    "displayName": "Background Color",
+                    "type": {
+                        "fill": {
+                            "solid": {
+                                "color": true
+                            }
+                        }
+                    }
+                },
+                "valueFontSize": {
+                    "displayName": "Value Font Size (px)",
+                    "type": {
+                        "numeric": true
+                    }
+                },
+                "valueFontColor": {
+                    "displayName": "Value Font Color",
+                    "type": {
+                        "fill": {
+                            "solid": {
+                                "color": true
+                            }
+                        }
+                    }
+                },
+                "labelFontSize": {
+                    "displayName": "Label Font Size (px)",
+                    "type": {
+                        "numeric": true
+                    }
+                },
+                "labelFontColor": {
+                    "displayName": "Label Font Color",
+                    "type": {
+                        "fill": {
+                            "solid": {
+                                "color": true
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "geometry": {
+            "displayName": "Radar Geometry",
+            "properties": {
+                "radarSizeRatio": {
+                    "displayName": "Radar Size Ratio",
+                    "type": {
+                        "numeric": true
+                    }
+                },
+                "sectorGap": {
+                    "displayName": "Sector Gap (Degrees)",
+                    "type": {
+                        "numeric": true
+                    }
+                },
+                "arcInnerRatio": {
+                    "displayName": "Arc Inner Ratio",
+                    "type": {
+                        "numeric": true
+                    }
+                },
+                "arcOuterRatio": {
+                    "displayName": "Arc Outer Ratio",
+                    "type": {
+                        "numeric": true
+                    }
+                },
+                "labelRatio": {
+                    "displayName": "Label Ratio",
+                    "type": {
+                        "numeric": true
+                    }
+                }
+            }
+        },
+        "radarStyle": {
+            "displayName": "Radar Style",
+            "properties": {
+                "ringsColor": {
+                    "displayName": "Rings Color",
+                    "type": {
+                        "fill": {
+                            "solid": {
+                                "color": true
+                            }
+                        }
+                    }
+                },
+                "ringsStrokeWidth": {
+                    "displayName": "Rings Stroke Width (px)",
+                    "type": {
+                        "numeric": true
+                    }
+                },
+                "axisColor": {
+                    "displayName": "Axis Color",
+                    "type": {
+                        "fill": {
+                            "solid": {
+                                "color": true
+                            }
+                        }
+                    }
+                },
+                "axisStrokeWidth": {
+                    "displayName": "Axis Stroke Width (px)",
+                    "type": {
+                        "numeric": true
+                    }
+                }
+            }
+        },
+        "polygonAndDots": {
+            "displayName": "Polygon & Dots",
+            "properties": {
+                "polygonFillOpacity": {
+                    "displayName": "Polygon Fill Opacity",
+                    "type": {
+                        "numeric": true
+                    }
+                },
+                "polygonStrokeWidth": {
+                    "displayName": "Polygon Stroke Width (px)",
+                    "type": {
+                        "numeric": true
+                    }
+                },
+                "dotRadius": {
+                    "displayName": "Dot Radius (px)",
+                    "type": {
+                        "numeric": true
+                    }
+                },
+                "dotStrokeWidth": {
+                    "displayName": "Dot Stroke Width (px)",
+                    "type": {
+                        "numeric": true
+                    }
+                }
+            }
+        },
+        "discipline": {
+            "displayName": "Discipline",
+            "properties": {
+                "disciplineName_0": {
+                    "displayName": "Discipline 1 Name",
+                    "type": {
+                        "text": true
+                    }
+                },
+                "disciplineColor_0": {
+                    "displayName": "Discipline 1 Color",
+                    "type": {
+                        "fill": {
+                            "solid": {
+                                "color": true
+                            }
+                        }
+                    }
+                },
+                "disciplineName_1": {
+                    "displayName": "Discipline 2 Name",
+                    "type": {
+                        "text": true
+                    }
+                },
+                "disciplineColor_1": {
+                    "displayName": "Discipline 2 Color",
+                    "type": {
+                        "fill": {
+                            "solid": {
+                                "color": true
+                            }
+                        }
+                    }
+                },
+                "disciplineName_2": {
+                    "displayName": "Discipline 3 Name",
+                    "type": {
+                        "text": true
+                    }
+                },
+                "disciplineColor_2": {
+                    "displayName": "Discipline 3 Color",
+                    "type": {
+                        "fill": {
+                            "solid": {
+                                "color": true
+                            }
+                        }
+                    }
+                },
+                "disciplineName_3": {
+                    "displayName": "Discipline 4 Name",
+                    "type": {
+                        "text": true
+                    }
+                },
+                "disciplineColor_3": {
+                    "displayName": "Discipline 4 Color",
+                    "type": {
+                        "fill": {
+                            "solid": {
+                                "color": true
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "proficiency": {
+            "displayName": "Proficiency",
+            "properties": {
+                "scoreThresholdMaster": {
+                    "displayName": "Score Threshold Master (%)",
+                    "type": {
+                        "numeric": true
+                    }
+                },
+                "scoreThresholdAdvance": {
+                    "displayName": "Score Threshold Advance (%)",
+                    "type": {
+                        "numeric": true
+                    }
+                },
+                "colorMaster": {
+                    "displayName": "Master Color",
+                    "type": {
+                        "fill": {
+                            "solid": {
+                                "color": true
+                            }
+                        }
+                    }
+                },
+                "colorAdvance": {
+                    "displayName": "Advance Color",
+                    "type": {
+                        "fill": {
+                            "solid": {
+                                "color": true
+                            }
+                        }
+                    }
+                },
+                "colorIntermediate": {
+                    "displayName": "Intermediate Color",
+                    "type": {
+                        "fill": {
+                            "solid": {
+                                "color": true
+                            }
+                        }
+                    }
+                },
+                "colorNone": {
+                    "displayName": "No Data Color",
+                    "type": {
+                        "fill": {
+                            "solid": {
+                                "color": true
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "legend": {
+            "displayName": "Legend",
+            "properties": {
+                "show": {
+                    "displayName": "Show Legend",
+                    "type": {
+                        "bool": true
+                    }
+                }
+            }
+        },
+        "overlay": {
+            "displayName": "Leader Overlay",
+            "properties": {
+                "showOverlay": {
+                    "displayName": "Show Overlay",
+                    "type": {
+                        "bool": true
+                    }
+                },
+                "profileSelection": {
+                    "displayName": "Select Profile (1, 2, or 3)",
+                    "type": {
+                        "numeric": true
+                    }
+                },
+                "overlayColor": {
+                    "displayName": "Overlay Color",
+                    "type": {
+                        "fill": {
+                            "solid": {
+                                "color": true
+                            }
+                        }
+                    }
+                },
+                "overlayStrokeWidth": {
+                    "displayName": "Overlay Stroke Width (px)",
+                    "type": {
+                        "numeric": true
+                    }
+                },
+                "overlayFillOpacity": {
+                    "displayName": "Overlay Fill Opacity",
+                    "type": {
+                        "numeric": true
+                    }
+                }
+            }
+        },
+        "profile1": {
+            "displayName": "Profile 1",
+            "properties": {
+                "profileName": {
+                    "displayName": "Profile Name",
+                    "type": { "text": true }
+                },
+                "score_1": {
+                    "displayName": "Score 1",
+                    "type": { "numeric": true }
+                },
+                "score_2": {
+                    "displayName": "Score 2",
+                    "type": { "numeric": true }
+                },
+                "score_3": {
+                    "displayName": "Score 3",
+                    "type": { "numeric": true }
+                },
+                "score_4": {
+                    "displayName": "Score 4",
+                    "type": { "numeric": true }
+                },
+                "score_5": {
+                    "displayName": "Score 5",
+                    "type": { "numeric": true }
+                },
+                "score_6": {
+                    "displayName": "Score 6",
+                    "type": { "numeric": true }
+                },
+                "score_7": {
+                    "displayName": "Score 7",
+                    "type": { "numeric": true }
+                },
+                "score_8": {
+                    "displayName": "Score 8",
+                    "type": { "numeric": true }
+                },
+                "score_9": {
+                    "displayName": "Score 9",
+                    "type": { "numeric": true }
+                },
+                "score_10": {
+                    "displayName": "Score 10",
+                    "type": { "numeric": true }
+                },
+                "score_11": {
+                    "displayName": "Score 11",
+                    "type": { "numeric": true }
+                },
+                "score_12": {
+                    "displayName": "Score 12",
+                    "type": { "numeric": true }
+                }
+            }
+        },
+        "profile2": {
+            "displayName": "Profile 2",
+            "properties": {
+                "profileName": {
+                    "displayName": "Profile Name",
+                    "type": { "text": true }
+                },
+                "score_1": {
+                    "displayName": "Score 1",
+                    "type": { "numeric": true }
+                },
+                "score_2": {
+                    "displayName": "Score 2",
+                    "type": { "numeric": true }
+                },
+                "score_3": {
+                    "displayName": "Score 3",
+                    "type": { "numeric": true }
+                },
+                "score_4": {
+                    "displayName": "Score 4",
+                    "type": { "numeric": true }
+                },
+                "score_5": {
+                    "displayName": "Score 5",
+                    "type": { "numeric": true }
+                },
+                "score_6": {
+                    "displayName": "Score 6",
+                    "type": { "numeric": true }
+                },
+                "score_7": {
+                    "displayName": "Score 7",
+                    "type": { "numeric": true }
+                },
+                "score_8": {
+                    "displayName": "Score 8",
+                    "type": { "numeric": true }
+                },
+                "score_9": {
+                    "displayName": "Score 9",
+                    "type": { "numeric": true }
+                },
+                "score_10": {
+                    "displayName": "Score 10",
+                    "type": { "numeric": true }
+                },
+                "score_11": {
+                    "displayName": "Score 11",
+                    "type": { "numeric": true }
+                },
+                "score_12": {
+                    "displayName": "Score 12",
+                    "type": { "numeric": true }
+                }
+            }
+        },
+        "profile3": {
+            "displayName": "Profile 3",
+            "properties": {
+                "profileName": {
+                    "displayName": "Profile Name",
+                    "type": { "text": true }
+                },
+                "score_1": {
+                    "displayName": "Score 1",
+                    "type": { "numeric": true }
+                },
+                "score_2": {
+                    "displayName": "Score 2",
+                    "type": { "numeric": true }
+                },
+                "score_3": {
+                    "displayName": "Score 3",
+                    "type": { "numeric": true }
+                },
+                "score_4": {
+                    "displayName": "Score 4",
+                    "type": { "numeric": true }
+                },
+                "score_5": {
+                    "displayName": "Score 5",
+                    "type": { "numeric": true }
+                },
+                "score_6": {
+                    "displayName": "Score 6",
+                    "type": { "numeric": true }
+                },
+                "score_7": {
+                    "displayName": "Score 7",
+                    "type": { "numeric": true }
+                },
+                "score_8": {
+                    "displayName": "Score 8",
+                    "type": { "numeric": true }
+                },
+                "score_9": {
+                    "displayName": "Score 9",
+                    "type": { "numeric": true }
+                },
+                "score_10": {
+                    "displayName": "Score 10",
+                    "type": { "numeric": true }
+                },
+                "score_11": {
+                    "displayName": "Score 11",
+                    "type": { "numeric": true }
+                },
+                "score_12": {
+                    "displayName": "Score 12",
+                    "type": { "numeric": true }
+                }
+            }
+        }
+    },
+    "supportsHighlight": false,
+    "advancedEditModeSupport": 1,
+    "privileges": []
+}

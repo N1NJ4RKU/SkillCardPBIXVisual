@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "target": "ES6",
+    "module": "commonjs",
+    "lib": ["ES6", "dom"],
+    "strict": false,
+    "noImplicitAny": false,
+    "outDir": ".tmp/build/src",
+    "rootDir": ".",
+    "sourceMap": true,
+    "types": ["powerbi-visuals-api"]
+  },
+  "files": [
+    "./src/visual.ts",
+    "./src/settings.ts"
+  ]
+}
